@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free AIF-C01 Practice Quiz &amp; Score Grader | AWS Certified AI Practitioner</title>
+<meta name="description" content="Free 10-question AWS Certified AI Practitioner (AIF-C01) practice quiz with explanations, plus a domain score grader for the four practice exams in the book by Riham Chowdhury and Fahim Azmol.">
+<link rel="canonical" href="https://chowdhuryriham.github.io/aif-c01-practice-tests/">
+<meta property="og:title" content="Free AIF-C01 practice quiz + score grader">
+<meta property="og:description" content="10 exam-style questions with explanations, one from every domain.">
+<meta property="og:image" content="https://chowdhuryriham.github.io/aif-c01-practice-tests/cover.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "AWS Certified AI Practitioner (AIF-C01) Practice Tests", "alternativeHeadline": "260 Original Exam-Style Questions with Explanations, Domain Review and a 14-Day Study Plan", "author": [{"@type": "Person", "name": "Riham Chowdhury"}, {"@type": "Person", "name": "Fahim Azmol"}], "bookEdition": "2027 Edition", "datePublished": "2026-11", "inLanguage": "en", "numberOfPages": 138, "image": "https://chowdhuryriham.github.io/aif-c01-practice-tests/cover.jpg", "url": "https://chowdhuryriham.github.io/aif-c01-practice-tests/", "sameAs": ["https://github.com/chowdhuryriham/aif-c01-practice-tests"], "about": ["AWS Certified AI Practitioner", "AIF-C01", "Generative AI", "Amazon Bedrock", "Certification exam preparation"], "workExample": [{"@type": "Book", "bookFormat": "https://schema.org/Paperback"}, {"@type": "Book", "bookFormat": "https://schema.org/EBook"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Quiz", "name": "Free AIF-C01 practice quiz: 10 questions", "educationalAlignment": {"@type": "AlignmentObject", "alignmentType": "assesses", "targetName": "AWS Certified AI Practitioner (AIF-C01)"}, "about": "AWS Certified AI Practitioner exam", "numberOfQuestions": 10}</script>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#16202b;--dim:#5d6875;--line:#dfe3e8;--brand:#232f3e;--accent:#ff9900;--ok:#1a7f37;--bad:#c62828;--okbg:#e6f4ea;--badbg:#fdecea}
+@media(prefers-color-scheme:dark){:root{--bg:#0e141b;--card:#161f29;--text:#e9eef4;--dim:#9ba7b4;--line:#283544;--brand:#e9eef4;--okbg:#12301c;--badbg:#3a1616;--ok:#5cd17f;--bad:#ff7b72}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+header{padding:40px 0 20px;display:grid;grid-template-columns:190px 1fr;gap:30px;align-items:center}
+header img{width:100%;height:auto;border-radius:6px;box-shadow:0 14px 40px -12px #0007}
+h1{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.15;margin:0 0 8px}
+.sub{color:var(--dim);margin:0 0 6px}.by{margin:0 0 16px;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;font:inherit;font-weight:700;text-decoration:none;border:2px solid var(--accent);color:var(--text);background:none;cursor:pointer}
+.btn.main{background:var(--accent);color:#16202b}
+nav.jump{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 0}nav.jump a{color:var(--dim);font-size:.9rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0}
+h2{margin:0 0 6px;font-size:1.3rem}.lead{color:var(--dim);margin:0 0 14px}
+.q{font-weight:600;margin:0 0 12px}.meta{color:var(--dim);font-size:.85rem;margin:0 0 4px}
+.opt{display:block;width:100%;text-align:left;padding:11px 14px;margin:0 0 8px;border:1.5px solid var(--line);border-radius:10px;background:none;color:var(--text);font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.why{padding:12px 14px;border-left:4px solid var(--accent);background:var(--bg);border-radius:6px;margin:10px 0}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:0 0 14px}.bar i{display:block;height:100%;background:var(--accent);border-radius:3px;transition:width .2s}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+select,textarea{font:inherit;color:var(--text);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:9px 12px}
+textarea{width:100%;min-height:92px;font-family:ui-monospace,Menlo,Consolas,monospace}
+table{width:100%;border-collapse:collapse;margin:12px 0}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}td.n{text-align:right;white-space:nowrap}
+.pill{display:inline-block;min-width:52px;text-align:center;padding:2px 8px;border-radius:999px;font-weight:700;font-size:.85rem}
+.pill.ok{background:var(--okbg);color:var(--ok)}.pill.bad{background:var(--badbg);color:var(--bad)}
+.err{color:var(--bad);font-weight:600}
+ul.links{margin:0;padding-left:20px}a{color:inherit}
+footer{color:var(--dim);font-size:.85rem;padding:6px 0 40px}
+@media(max-width:620px){header{grid-template-columns:1fr;gap:16px;padding-top:24px}header img{width:140px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <img src="cover.jpg" alt="Cover of AWS Certified AI Practitioner (AIF-C01) Practice Tests" width="400" height="640">
+  <div>
+    <h1>Free AIF-C01 Practice Quiz &amp; Score Grader</h1>
+    <p class="sub">Companion tools for <b>AWS Certified AI Practitioner (AIF-C01) Practice Tests</b> (2027 Edition), matched to the October 2026 exam guide (version 1.2).</p>
+    <p class="by">by Riham Chowdhury &amp; Fahim Azmol</p>
+    <div class="btns">
+      <a class="btn main" href="#quiz">▶ Start the free quiz</a>
+      <a class="btn" href="https://www.amazon.com/s?k=AWS+Certified+AI+Practitioner+AIF-C01+Practice+Tests+Riham+Chowdhury">Get the book on Amazon</a>
+      <a class="btn" href="https://github.com/chowdhuryriham/aif-c01-practice-tests">View on GitHub</a>
+    </div>
+    <nav class="jump"><a href="#grader">Score grader</a>·<a href="#updates">Exam updates</a>·<a href="#official">Official resources</a></nav>
+  </div>
+</header>
+
+<section id="quiz" aria-live="polite">
+  <h2>Free 10-question quiz</h2>
+  <p class="lead">Ten questions covering all five exam domains, taken from Practice Exam 1 in the book, each with a short explanation.</p>
+  <div id="qz"></div>
+</section>
+
+<section id="grader">
+  <h2>Score grader for the book's practice exams</h2>
+  <p class="lead">Finished a practice exam from the book? Type your 65 answers in order and get your score for each domain. For <i>Select TWO</i> questions, type both letters together (for example <code>AE</code>). Use <code>-</code> for a blank.</p>
+  <div class="row"><label>Practice exam <select id="gx"><option>1</option><option>2</option><option>3</option><option>4</option></select></label></div>
+  <p><textarea id="ga" placeholder="D B C C A ..." aria-label="Your 65 answers"></textarea></p>
+  <div class="row"><button class="btn main" id="gb">Score my exam</button><span id="gc" class="meta"></span></div>
+  <div id="gr"></div>
+</section>
+
+<section id="updates">
+  <h2>Exam updates</h2>
+  <p class="lead">The book matches the AIF-C01 exam guide <b>version 1.2 (October 29, 2026)</b>. Last checked: <b>November 28, 2026</b>, with no changes since printing.</p>
+  <p>If AWS changes the exam, we list what changed and what to study instead in <a href="https://github.com/chowdhuryriham/aif-c01-practice-tests/blob/main/UPDATES.md">UPDATES.md</a>. Check it before exam day.</p>
+</section>
+
+<section id="official">
+  <h2>Official resources</h2>
+  <ul class="links">
+    <li><a href="https://docs.aws.amazon.com/aws-certification/">AIF-C01 exam guide</a> (domains, in-scope services, revision history)</li>
+    <li><a href="https://aws.amazon.com/certification/certified-ai-practitioner/">Exam page</a> (format, cost, booking)</li>
+    <li><a href="https://docs.aws.amazon.com/bedrock/">Amazon Bedrock User Guide</a></li>
+    <li><a href="https://docs.aws.amazon.com/bedrock-agentcore/">Amazon Bedrock AgentCore Developer Guide</a></li>
+  </ul>
+</section>
+
+<footer>
+  <b>Not affiliated with AWS.</b> This is an independent study aid, not written, endorsed, sponsored or approved by Amazon Web Services, Inc. or its affiliates.
+  All questions are original and are not real exam questions. Passing these practice tests does not guarantee a passing score on the real exam.
+  AWS and AWS service names are trademarks of Amazon.com, Inc. or its affiliates.
+  Questions and explanations © 2026 Riham Chowdhury &amp; Fahim Azmol. Code: MIT License.
+</footer>
+</div>
+<script>
+const QS=[{"n": 1, "q": "What is the main difference between a transparent model and a ‘black box’ model?", "options": {"A": "Black box models cannot be deployed in production on AWS because they cannot be audited", "B": "Transparent models are always more accurate than black box models on every type of task", "C": "Transparent models can only be trained on labeled image data, not on text or tables", "D": "People can understand how a transparent model reaches its outputs; a black box hides why"}, "answer": "D", "domain": 4, "why": "Transparency means the model’s logic can be understood. Complex models often trade some interpretability for higher performance."}, {"n": 2, "q": "A company sends long documents to a foundation model and asks for short summaries. How does Amazon Bedrock on-demand pricing for text models charge for this?", "options": {"A": "A flat monthly fee for each user of the application", "B": "Per input token and per output token processed", "C": "Per hour that the model endpoint is running", "D": "Per GB of document data stored with the model"}, "answer": "B", "domain": 2, "why": "On-demand text inference is billed by the number of input and output tokens. Long inputs and long outputs both raise cost."}, {"n": 3, "q": "A logistics company must calculate shipping tax using a fixed formula set by law. The result must always be exactly the same for the same input. What is the BEST approach?", "options": {"A": "Use a generative AI model with a low temperature", "B": "Train a deep learning model on past tax calculations", "C": "Use rule-based code that implements the formula", "D": "Use a clustering model to group shipments"}, "answer": "C", "domain": 1, "why": "When a specific, deterministic outcome is required and the rules are known, AI/ML is not appropriate. Simple rule-based code is cheaper, exact and easier to audit."}, {"n": 4, "q": "A company wants its chatbot to refuse to give investment advice and to block insults in user messages. Which feature should it configure?", "options": {"A": "Amazon Comprehend sentiment analysis on every response", "B": "A lower temperature setting in the inference parameters", "C": "Amazon Bedrock Guardrails with a denied topic and content filters", "D": "Amazon Bedrock Prompt Management with a new prompt version"}, "answer": "C", "domain": 4, "why": "Bedrock Guardrails can block defined denied topics such as investment advice and filter harmful content such as insults in prompts and responses."}, {"n": 5, "q": "A warehouse robot learns to pick items faster by receiving a reward each time it completes a pick without dropping the item. Which type of learning is this?", "options": {"A": "Reinforcement learning", "B": "Unsupervised learning", "C": "Semi-supervised learning", "D": "Supervised learning"}, "answer": "A", "domain": 1, "why": "Reinforcement learning trains an agent through trial and error using rewards and penalties from its environment."}, {"n": 7, "q": "A company must ensure that its AI application’s data stays in a specific country to meet regulations. Which data governance consideration is this?", "options": {"A": "Prompt caching", "B": "Data residency", "C": "Model distillation", "D": "Data labeling"}, "answer": "B", "domain": 5, "why": "Data residency requires data to be stored and processed in specific locations. On AWS you control this by choosing the Regions you use."}, {"n": 8, "q": "Which is a known DISADVANTAGE of generative AI that business users must plan for?", "options": {"A": "It always returns exactly the same answer for the same prompt", "B": "It can generate images but cannot generate or summarize text", "C": "It cannot understand questions written in everyday natural language", "D": "It can produce confident but incorrect answers (hallucinations)"}, "answer": "D", "domain": 2, "why": "Generative models can produce plausible but false content. Grounding, guardrails and human review help reduce the risk."}, {"n": 9, "q": "A team wants to try open-source foundation models with one click and deploy them to its own managed endpoints inside its AWS account. Which option fits?", "options": {"A": "Amazon Personalize", "B": "Amazon Bedrock Knowledge Bases", "C": "Amazon SageMaker Canvas", "D": "Amazon SageMaker JumpStart"}, "answer": "D", "domain": 2, "why": "SageMaker JumpStart provides a hub of pre-trained and open-source models that can be deployed to SageMaker AI endpoints in your account with little setup."}, {"n": 10, "q": "A healthcare company needs AWS compliance reports, such as SOC reports, and wants to review AWS agreements. Where can it get them?", "options": {"A": "AWS Artifact", "B": "AWS Config", "C": "Amazon CloudWatch", "D": "Amazon Personalize"}, "answer": "A", "domain": 5, "why": "AWS Artifact is the self-service portal for AWS compliance reports and agreements."}, {"n": 11, "q": "What is an AI agent in a foundation model application?", "options": {"A": "A prompt template that inserts customer data into a fixed message for each user", "B": "A system that uses a model to plan steps, call tools and take actions toward a goal", "C": "A vector database that returns the most similar documents to a user’s query", "D": "A model fine-tuned to answer frequently asked questions in one specific business domain"}, "answer": "B", "domain": 3, "why": "An agent uses a foundation model to reason about a goal, decide which tools to use, take actions and adjust based on results."}], KEYS={"1": {"answers": {"1": "D", "2": "B", "3": "C", "4": "C", "5": "A", "6": "A", "7": "B", "8": "D", "9": "D", "10": "A", "11": "B", "12": "C", "13": "A", "14": "C", "15": "C", "16": "AE", "17": "B", "18": "CD", "19": "C", "20": "B", "21": "A", "22": "B", "23": "B", "24": "A", "25": "D", "26": "A", "27": "B", "28": "A", "29": "A", "30": "C", "31": "A", "32": "A", "33": "B", "34": "B", "35": "CD", "36": "D", "37": "A", "38": "B", "39": "A", "40": "B", "41": "B", "42": "D", "43": "D", "44": "C", "45": "C", "46": "C", "47": "C", "48": "D", "49": "D", "50": "C", "51": "B", "52": "D", "53": "A", "54": "D", "55": "C", "56": "CE", "57": "C", "58": "C", "59": "D", "60": "D", "61": "AE", "62": "B", "63": "A", "64": "D", "65": "D"}, "domains": {"1": [3, 5, 19, 27, 39, 43, 46, 52, 54, 61, 62, 63, 65], "2": [2, 8, 9, 14, 15, 16, 20, 22, 24, 28, 30, 33, 36, 38, 50, 51], "3": [11, 12, 21, 25, 26, 31, 32, 42, 45, 47, 48, 49, 53, 55, 56, 59, 60, 64], "4": [1, 4, 6, 13, 23, 29, 34, 35, 57], "5": [7, 10, 17, 18, 37, 40, 41, 44, 58]}}, "2": {"answers": {"1": "D", "2": "C", "3": "B", "4": "D", "5": "C", "6": "B", "7": "C", "8": "D", "9": "D", "10": "B", "11": "B", "12": "B", "13": "C", "14": "D", "15": "A", "16": "B", "17": "BD", "18": "A", "19": "BD", "20": "D", "21": "D", "22": "A", "23": "B", "24": "AB", "25": "B", "26": "D", "27": "D", "28": "B", "29": "A", "30": "C", "31": "A", "32": "B", "33": "A", "34": "D", "35": "B", "36": "A", "37": "B", "38": "C", "39": "D", "40": "C", "41": "A", "42": "B", "43": "B", "44": "AB", "45": "AB", "46": "A", "47": "B", "48": "AC", "49": "A", "50": "CE", "51": "A", "52": "A", "53": "D", "54": "C", "55": "C", "56": "D", "57": "C", "58": "A", "59": "C", "60": "C", "61": "A", "62": "A", "63": "D", "64": "C", "65": "C"}, "domains": {"1": [8, 11, 20, 23, 25, 32, 35, 36, 37, 41, 50, 53, 59], "2": [5, 9, 10, 12, 19, 26, 30, 33, 38, 42, 43, 48, 52, 54, 60, 62], "3": [1, 2, 6, 7, 15, 22, 28, 29, 34, 39, 44, 45, 51, 56, 57, 58, 63, 64], "4": [4, 14, 17, 18, 27, 46, 47, 49, 65], "5": [3, 13, 16, 21, 24, 31, 40, 55, 61]}}, "3": {"answers": {"1": "C", "2": "AD", "3": "D", "4": "B", "5": "D", "6": "D", "7": "A", "8": "D", "9": "B", "10": "B", "11": "B", "12": "AC", "13": "A", "14": "D", "15": "A", "16": "C", "17": "D", "18": "DE", "19": "D", "20": "C", "21": "A", "22": "D", "23": "B", "24": "BC", "25": "C", "26": "A", "27": "A", "28": "C", "29": "A", "30": "A", "31": "A", "32": "B", "33": "A", "34": "D", "35": "CD", "36": "B", "37": "A", "38": "BD", "39": "C", "40": "B", "41": "C", "42": "C", "43": "CE", "44": "D", "45": "D", "46": "C", "47": "D", "48": "A", "49": "C", "50": "A", "51": "C", "52": "C", "53": "B", "54": "B", "55": "A", "56": "B", "57": "B", "58": "AB", "59": "B", "60": "D", "61": "B", "62": "C", "63": "C", "64": "D", "65": "CD"}, "domains": {"1": [8, 20, 21, 26, 27, 29, 30, 38, 54, 55, 60, 61, 64], "2": [4, 5, 6, 10, 13, 25, 28, 32, 34, 35, 41, 44, 50, 51, 57, 58], "3": [1, 2, 3, 9, 14, 18, 19, 24, 33, 37, 40, 42, 45, 46, 49, 53, 56, 59], "4": [7, 15, 17, 22, 36, 43, 48, 52, 65], "5": [11, 12, 16, 23, 31, 39, 47, 62, 63]}}, "4": {"answers": {"1": "BC", "2": "AB", "3": "A", "4": "C", "5": "A", "6": "A", "7": "C", "8": "A", "9": "C", "10": "D", "11": "D", "12": "D", "13": "C", "14": "CE", "15": "AD", "16": "D", "17": "A", "18": "A", "19": "CD", "20": "B", "21": "C", "22": "C", "23": "C", "24": "CD", "25": "DE", "26": "B", "27": "D", "28": "B", "29": "B", "30": "C", "31": "C", "32": "B", "33": "D", "34": "A", "35": "B", "36": "B", "37": "A", "38": "D", "39": "A", "40": "D", "41": "A", "42": "B", "43": "D", "44": "A", "45": "A", "46": "B", "47": "D", "48": "C", "49": "A", "50": "A", "51": "D", "52": "CD", "53": "C", "54": "D", "55": "B", "56": "CD", "57": "B", "58": "D", "59": "B", "60": "C", "61": "B", "62": "BE", "63": "B", "64": "C", "65": "C"}, "domains": {"1": [2, 5, 10, 13, 16, 20, 26, 28, 29, 31, 33, 40, 61], "2": [7, 8, 12, 19, 30, 32, 35, 38, 47, 50, 51, 52, 54, 58, 63, 64], "3": [3, 6, 9, 14, 15, 18, 22, 25, 36, 37, 42, 44, 46, 49, 53, 59, 60, 62], "4": [4, 23, 24, 34, 41, 43, 45, 48, 56], "5": [1, 11, 17, 21, 27, 39, 55, 57, 65]}}};
+const DOM={1:"Fundamentals of AI and ML (20%)",2:"Fundamentals of Generative AI (24%)",3:"Applications of Foundation Models (28%)",4:"Guidelines for Responsible AI (14%)",5:"Security, Compliance and Governance (14%)"};
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let qi=0,score=0;
+function quiz(){
+  const box=$('#qz');
+  if(qi>=QS.length){
+    box.innerHTML=`<p class="q">You scored ${score} out of ${QS.length}.</p><p>${score>=8?'Great start.':'A good baseline.'} The book has <b>260 more questions</b> in four full 65-question exams, a review chapter for every domain and a 14-day study plan.</p>
+    <div class="btns"><a class="btn main" href="${'https://www.amazon.com/s?k=AWS+Certified+AI+Practitioner+AIF-C01+Practice+Tests+Riham+Chowdhury'}">Get the full book</a><button class="btn" id="again">Try again</button></div>`;
+    $('#again').onclick=()=>{qi=0;score=0;quiz()};return}
+  const q=QS[qi];
+  box.innerHTML=`<div class="bar"><i style="width:${qi/QS.length*100}%"></i></div><p class="meta">Question ${qi+1} of ${QS.length} · Domain ${q.domain}: ${esc(DOM[q.domain])}</p>
+   <p class="q">${esc(q.q)}</p>${Object.entries(q.options).map(([k,v])=>`<button class="opt" data-k="${k}"><b>${k}.</b> ${esc(v)}</button>`).join('')}<div id="qf"></div>`;
+  box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    const ok=b.dataset.k===q.answer;if(ok)score++;
+    box.querySelectorAll('.opt').forEach(o=>{o.disabled=true;if(o.dataset.k===q.answer)o.classList.add('right')});
+    if(!ok)b.classList.add('wrong');
+    $('#qf').innerHTML=`<div class="why"><b>${ok?'Correct!':'Not quite. The answer is '+q.answer+'.'}</b> ${esc(q.why)}</div><button class="btn main" id="nx">${qi+1<QS.length?'Next question →':'See my score'}</button>`;
+    $('#nx').onclick=()=>{qi++;quiz();$('#quiz').scrollIntoView({behavior:'smooth'})};$('#nx').focus();
+  });
+}
+quiz();
+const parse=t=>t.toUpperCase().replace(/,/g,' ').split(/\s+/).filter(Boolean).map(a=>a==='-'?'':[...a].sort().join(''));
+$('#ga').oninput=()=>{const n=parse($('#ga').value).length;$('#gc').textContent=n+' of 65 answers'};
+$('#gb').onclick=()=>{
+  const ex=$('#gx').value,k=KEYS[ex],mine=parse($('#ga').value),out=$('#gr');
+  if(mine.length!==65){out.innerHTML=`<p class="err">Found ${mine.length} answers. There must be exactly 65 (use - for a blank).</p>`;return}
+  if(mine.some(a=>a&&!/^[A-E]{1,2}$/.test(a))){out.innerHTML='<p class="err">Use only the letters A to E (two letters together for Select TWO).</p>';return}
+  const wrong=[];for(let q=1;q<=65;q++)if(mine[q-1]!==[...k.answers[q]].sort().join(''))wrong.push(q);
+  let ready=true,rows='';
+  for(const [d,qs] of Object.entries(k.domains)){const r=qs.filter(q=>!wrong.includes(q)).length,p=Math.round(100*r/qs.length);ready=ready&&p>=80;
+    rows+=`<tr><td>${esc(DOM[d])}</td><td class="n">${r}/${qs.length}</td><td class="n"><span class="pill ${p>=80?'ok':'bad'}">${p}%</span></td></tr>`}
+  const t=65-wrong.length,tp=Math.round(100*t/65);
+  out.innerHTML=`<table><thead><tr><th>Domain</th><th class="n">Right</th><th class="n">Score</th></tr></thead><tbody>${rows}
+   <tr><td><b>All domains</b></td><td class="n"><b>${t}/65</b></td><td class="n"><span class="pill ${tp>=80?'ok':'bad'}">${tp}%</span></td></tr></tbody></table>
+   <p><b>Review these questions:</b> ${wrong.join(', ')||'none, a perfect score!'}</p>
+   <p>${ready?'All five domains are at 80% or higher. Do it on two exams in a row and you are ready to book the real exam.':'Under 80% in a domain? Reread that domain\'s review chapter before your next practice exam.'}</p>`;
+};
+</script>
+</body>
+</html>

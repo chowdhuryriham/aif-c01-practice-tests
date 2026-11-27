@@ -1,0 +1,132 @@
+[
+ {
+  "n": 1,
+  "q": "What is the main difference between a transparent model and a ‘black box’ model?",
+  "options": {
+   "A": "Black box models cannot be deployed in production on AWS because they cannot be audited",
+   "B": "Transparent models are always more accurate than black box models on every type of task",
+   "C": "Transparent models can only be trained on labeled image data, not on text or tables",
+   "D": "People can understand how a transparent model reaches its outputs; a black box hides why"
+  },
+  "answer": "D",
+  "domain": 4,
+  "why": "Transparency means the model’s logic can be understood. Complex models often trade some interpretability for higher performance."
+ },
+ {
+  "n": 2,
+  "q": "A company sends long documents to a foundation model and asks for short summaries. How does Amazon Bedrock on-demand pricing for text models charge for this?",
+  "options": {
+   "A": "A flat monthly fee for each user of the application",
+   "B": "Per input token and per output token processed",
+   "C": "Per hour that the model endpoint is running",
+   "D": "Per GB of document data stored with the model"
+  },
+  "answer": "B",
+  "domain": 2,
+  "why": "On-demand text inference is billed by the number of input and output tokens. Long inputs and long outputs both raise cost."
+ },
+ {
+  "n": 3,
+  "q": "A logistics company must calculate shipping tax using a fixed formula set by law. The result must always be exactly the same for the same input. What is the BEST approach?",
+  "options": {
+   "A": "Use a generative AI model with a low temperature",
+   "B": "Train a deep learning model on past tax calculations",
+   "C": "Use rule-based code that implements the formula",
+   "D": "Use a clustering model to group shipments"
+  },
+  "answer": "C",
+  "domain": 1,
+  "why": "When a specific, deterministic outcome is required and the rules are known, AI/ML is not appropriate. Simple rule-based code is cheaper, exact and easier to audit."
+ },
+ {
+  "n": 4,
+  "q": "A company wants its chatbot to refuse to give investment advice and to block insults in user messages. Which feature should it configure?",
+  "options": {
+   "A": "Amazon Comprehend sentiment analysis on every response",
+   "B": "A lower temperature setting in the inference parameters",
+   "C": "Amazon Bedrock Guardrails with a denied topic and content filters",
+   "D": "Amazon Bedrock Prompt Management with a new prompt version"
+  },
+  "answer": "C",
+  "domain": 4,
+  "why": "Bedrock Guardrails can block defined denied topics such as investment advice and filter harmful content such as insults in prompts and responses."
+ },
+ {
+  "n": 5,
+  "q": "A warehouse robot learns to pick items faster by receiving a reward each time it completes a pick without dropping the item. Which type of learning is this?",
+  "options": {
+   "A": "Reinforcement learning",
+   "B": "Unsupervised learning",
+   "C": "Semi-supervised learning",
+   "D": "Supervised learning"
+  },
+  "answer": "A",
+  "domain": 1,
+  "why": "Reinforcement learning trains an agent through trial and error using rewards and penalties from its environment."
+ },
+ {
+  "n": 7,
+  "q": "A company must ensure that its AI application’s data stays in a specific country to meet regulations. Which data governance consideration is this?",
+  "options": {
+   "A": "Prompt caching",
+   "B": "Data residency",
+   "C": "Model distillation",
+   "D": "Data labeling"
+  },
+  "answer": "B",
+  "domain": 5,
+  "why": "Data residency requires data to be stored and processed in specific locations. On AWS you control this by choosing the Regions you use."
+ },
+ {
+  "n": 8,
+  "q": "Which is a known DISADVANTAGE of generative AI that business users must plan for?",
+  "options": {
+   "A": "It always returns exactly the same answer for the same prompt",
+   "B": "It can generate images but cannot generate or summarize text",
+   "C": "It cannot understand questions written in everyday natural language",
+   "D": "It can produce confident but incorrect answers (hallucinations)"
+  },
+  "answer": "D",
+  "domain": 2,
+  "why": "Generative models can produce plausible but false content. Grounding, guardrails and human review help reduce the risk."
+ },
+ {
+  "n": 9,
+  "q": "A team wants to try open-source foundation models with one click and deploy them to its own managed endpoints inside its AWS account. Which option fits?",
+  "options": {
+   "A": "Amazon Personalize",
+   "B": "Amazon Bedrock Knowledge Bases",
+   "C": "Amazon SageMaker Canvas",
+   "D": "Amazon SageMaker JumpStart"
+  },
+  "answer": "D",
+  "domain": 2,
+  "why": "SageMaker JumpStart provides a hub of pre-trained and open-source models that can be deployed to SageMaker AI endpoints in your account with little setup."
+ },
+ {
+  "n": 10,
+  "q": "A healthcare company needs AWS compliance reports, such as SOC reports, and wants to review AWS agreements. Where can it get them?",
+  "options": {
+   "A": "AWS Artifact",
+   "B": "AWS Config",
+   "C": "Amazon CloudWatch",
+   "D": "Amazon Personalize"
+  },
+  "answer": "A",
+  "domain": 5,
+  "why": "AWS Artifact is the self-service portal for AWS compliance reports and agreements."
+ },
+ {
+  "n": 11,
+  "q": "What is an AI agent in a foundation model application?",
+  "options": {
+   "A": "A prompt template that inserts customer data into a fixed message for each user",
+   "B": "A system that uses a model to plan steps, call tools and take actions toward a goal",
+   "C": "A vector database that returns the most similar documents to a user’s query",
+   "D": "A model fine-tuned to answer frequently asked questions in one specific business domain"
+  },
+  "answer": "B",
+  "domain": 3,
+  "why": "An agent uses a foundation model to reason about a goal, decide which tools to use, take actions and adjust based on results."
+ }
+]
