@@ -36,6 +36,14 @@ Both tools use only the Python standard library.
 - Amazon Bedrock User Guide: https://docs.aws.amazon.com/bedrock/
 - Amazon Bedrock AgentCore Developer Guide: https://docs.aws.amazon.com/bedrock-agentcore/
 
+## Support this project
+
+Everything here is free and always will be. If it saved you time or helped you pass, you can leave a small **voluntary** gift to say thanks. It is never required.
+
+<img src="support-qr.png" alt="QR code: scan with your bank's app to send a gift to Riham Chowdhury" width="180">
+
+Scan the code with your bank's app. You can also help for free: **star this repository**, share it with a friend, or leave an honest review of the book on Amazon.
+
 ## Found a mistake?
 
 [Open an issue](https://github.com/chowdhuryriham/aif-c01-practice-tests/issues) with the exam and question number. We check every report.
