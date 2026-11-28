@@ -29,7 +29,7 @@ def main() -> None:
         else:
             print(f"Not quite. The answer is {q['answer']}.")
         print(textwrap.fill("Why: " + q["why"], 78))
-    print(f"\nYou scored {score}/{len(QS)}. The book has 260 more questions in four full exams.")
+    print(f"\nYou scored {score}/{len(QS)}. The book has all 260 questions (these 10 come from Practice Exam 1) in four full exams.")
 
 
 if __name__ == "__main__":

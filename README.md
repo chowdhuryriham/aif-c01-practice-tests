@@ -30,7 +30,7 @@ Both tools use only the Python standard library.
 
 ## Official resources
 
-- AIF-C01 exam guide: https://docs.aws.amazon.com/aws-certification/
+- AIF-C01 exam guide: https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html
 - Exam page (format, cost, booking): https://aws.amazon.com/certification/certified-ai-practitioner/
 - Amazon Bedrock User Guide: https://docs.aws.amazon.com/bedrock/
 - Amazon Bedrock AgentCore Developer Guide: https://docs.aws.amazon.com/bedrock-agentcore/

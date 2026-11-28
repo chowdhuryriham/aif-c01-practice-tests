@@ -8,4 +8,4 @@ AWS updates its exam guides from time to time. When it does, we add the change h
 |---|---|---|---|
 | November 28, 2026 | 1.2 | No changes since the book was printed. | Nothing. Study with the book as it is. |
 
-Before you book the exam, compare the version on the [official exam guide](https://docs.aws.amazon.com/aws-certification/) with the version above.
+Before you book the exam, compare the version on the [official exam guide](https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html) with the version above.

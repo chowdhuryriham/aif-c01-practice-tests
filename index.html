@@ -85,7 +85,7 @@ footer{color:var(--dim);font-size:.85rem;padding:6px 0 40px}
 <section id="official">
   <h2>Official resources</h2>
   <ul class="links">
-    <li><a href="https://docs.aws.amazon.com/aws-certification/">AIF-C01 exam guide</a> (domains, in-scope services, revision history)</li>
+    <li><a href="https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html">AIF-C01 exam guide</a> (domains, in-scope services, revision history)</li>
     <li><a href="https://aws.amazon.com/certification/certified-ai-practitioner/">Exam page</a> (format, cost, booking)</li>
     <li><a href="https://docs.aws.amazon.com/bedrock/">Amazon Bedrock User Guide</a></li>
     <li><a href="https://docs.aws.amazon.com/bedrock-agentcore/">Amazon Bedrock AgentCore Developer Guide</a></li>
@@ -107,7 +107,7 @@ let qi=0,score=0;
 function quiz(){
   const box=$('#qz');
   if(qi>=QS.length){
-    box.innerHTML=`<p class="q">You scored ${score} out of ${QS.length}.</p><p>${score>=8?'Great start.':'A good baseline.'} The book has <b>260 more questions</b> in four full 65-question exams, a review chapter for every domain and a 14-day study plan.</p>
+    box.innerHTML=`<p class="q">You scored ${score} out of ${QS.length}.</p><p>${score>=8?'Great start.':'A good baseline.'} The book has <b>all 260 questions</b> (these 10 come from Practice Exam 1) in four full 65-question exams, a review chapter for every domain and a 14-day study plan.</p>
     <div class="btns"><a class="btn main" href="${'https://www.amazon.com/s?k=AWS+Certified+AI+Practitioner+AIF-C01+Practice+Tests+Riham+Chowdhury'}">Get the full book</a><button class="btn" id="again">Try again</button></div>`;
     $('#again').onclick=()=>{qi=0;score=0;quiz()};return}
   const q=QS[qi];
