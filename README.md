@@ -4,6 +4,7 @@ Free tools for readers of *AWS Certified AI Practitioner (AIF-C01) Practice Test
 
 **Website (model tests + score grader):** https://chowdhuryriham.github.io/aif-c01-practice-tests/
 **Get the book:** [search on Amazon](https://www.amazon.com/s?k=AWS+Certified+AI+Practitioner+AIF-C01+Practice+Tests+Riham+Chowdhury)
+**Free 3-page sample (PDF):** [samples/AIF-C01-Practice-Tests_free-3-page-sample.pdf](samples/AIF-C01-Practice-Tests_free-3-page-sample.pdf), free to print for personal, family and classroom use.
 
 ---
 
