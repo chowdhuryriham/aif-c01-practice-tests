@@ -36,11 +36,14 @@ h2{margin:0 0 4px;font-size:1.3rem;line-height:1.3}h3{margin:0 0 6px;font-size:1
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0;box-shadow:var(--shadow)}
 .muted{color:var(--dim)}.small{font-size:.88rem}
 /* tabs */
-.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:5px;margin:18px 0 0}
+.tabs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:5px;margin:18px 0 0}
 .tab{min-height:52px;border:0;border-radius:10px;background:none;color:var(--dim);font:inherit;font-weight:700;cursor:pointer;line-height:1.2;padding:6px 8px}
 .tab small{display:block;font-weight:500;font-size:.78rem}
 .tab[aria-selected=true]{background:var(--card);color:var(--text);box-shadow:var(--shadow)}
 .tab[aria-selected=true].t-grader{color:var(--blue)}
+.tab[aria-selected=true].t-res{color:var(--green,#15803d)}
+.rgrp h3{margin:18px 0 4px;font-size:1rem}
+.rgrp p{margin:0 0 6px}
 [hidden]{display:none!important}
 /* test chooser */
 .choose{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -142,8 +145,9 @@ footer{color:var(--dim);font-size:.85rem;padding:6px 0 40px}
 </header>
 
 <div class="tabs" role="tablist" aria-label="Choose a tool">
-  <button class="tab t-tests" role="tab" id="tab-tests" aria-controls="tests" aria-selected="true">📝 Model tests<small>2 free tests · 10 questions each</small></button>
-  <button class="tab t-grader" role="tab" id="tab-grader" aria-controls="grader" aria-selected="false">📊 Score grader<small>for the book's 65-question exams</small></button>
+  <button class="tab t-tests" role="tab" id="tab-tests" aria-controls="tests" aria-selected="true">📝 Model tests<small>2 free tests</small></button>
+  <button class="tab t-grader" role="tab" id="tab-grader" aria-controls="grader" aria-selected="false">📊 Score grader<small>for the book's exams</small></button>
+  <button class="tab t-res" role="tab" id="tab-resources" aria-controls="resources" aria-selected="false">📚 Free resources<small>study links</small></button>
 </div>
 
 <section id="tests" role="tabpanel" aria-labelledby="tab-tests">
@@ -165,20 +169,50 @@ footer{color:var(--dim);font-size:.85rem;padding:6px 0 40px}
   <div id="gr" aria-live="polite"></div>
 </section>
 
+<section id="resources" role="tabpanel" aria-labelledby="tab-resources" hidden>
+  <div class="card">
+    <h2>Free study resources</h2>
+    <p class="muted">All of these are free and come from AWS itself. We link to them so you can keep studying after the book. We list no real exam questions anywhere. AWS pages change, so if a link moves, search the page title.</p>
+    <div class="rgrp"><h3>Start here</h3>
+      <ul class="links">
+        <li><a href="https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html">AIF-C01 exam guide</a>: the five domains, in-scope services and what changed between versions</li>
+        <li><a href="https://aws.amazon.com/certification/certified-ai-practitioner/">Exam page</a>: format, cost, languages and booking</li>
+        <li><a href="https://skillbuilder.aws/">AWS Skill Builder</a>: free AWS sign-in with digital courses. Search for "AI Practitioner" to find the exam prep material and any official sample questions AWS offers</li>
+        <li><a href="https://aws.amazon.com/training/digital/">AWS digital training</a>: the full list of free self-paced courses</li>
+        <li><a href="https://aws.amazon.com/certification/policies/before-testing/">Before you test</a>: ID rules, online vs test center, accommodations</li>
+      </ul></div>
+    <div class="rgrp"><h3>Domain 1: Fundamentals of AI and ML</h3>
+      <ul class="links">
+        <li><a href="https://aws.amazon.com/what-is/artificial-intelligence/">What is artificial intelligence?</a></li>
+        <li><a href="https://aws.amazon.com/machine-learning/">AWS machine learning overview</a></li>
+        <li><a href="https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html">What is Amazon SageMaker AI?</a></li>
+      </ul></div>
+    <div class="rgrp"><h3>Domains 2 and 3: Generative AI and foundation models</h3>
+      <ul class="links">
+        <li><a href="https://aws.amazon.com/what-is/foundation-models/">What are foundation models?</a></li>
+        <li><a href="https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html">What is Amazon Bedrock?</a></li>
+        <li><a href="https://aws.amazon.com/bedrock/">Amazon Bedrock product page</a></li>
+        <li><a href="https://docs.aws.amazon.com/bedrock-agentcore/">Amazon Bedrock AgentCore Developer Guide</a></li>
+      </ul></div>
+    <div class="rgrp"><h3>Domains 4 and 5: Responsible AI, security and compliance</h3>
+      <ul class="links">
+        <li><a href="https://aws.amazon.com/ai/responsible-ai/">Responsible AI at AWS</a></li>
+        <li><a href="https://aws.amazon.com/compliance/shared-responsibility-model/">The shared responsibility model</a></li>
+      </ul></div>
+    <div class="rgrp"><h3>Practice and keep up to date</h3>
+      <ul class="links">
+        <li><a href="https://catalog.workshops.aws/">AWS Workshops</a>: free hands-on labs (some need an AWS account, so watch for costs)</li>
+        <li><a href="https://aws.amazon.com/free/">AWS Free Tier</a>: what you can try without paying</li>
+        <li><a href="https://aws.amazon.com/blogs/machine-learning/">AWS Machine Learning blog</a>: new services and features</li>
+        <li><a href="https://github.com/chowdhuryriham/aif-c01-practice-tests/blob/main/UPDATES.md">Our exam updates page</a>: what changed in the exam since the book was printed</li>
+      </ul></div>
+  </div>
+</section>
+
 <section class="card" id="updates">
   <h2>Exam updates</h2>
   <p class="muted">The book matches the AIF-C01 exam guide <b>version 1.2 (October 29, 2026)</b>. Last checked: <b>November 28, 2026</b>, with no changes since printing.</p>
   <p style="margin-bottom:0">If AWS changes the exam, we list what changed and what to study instead in <a href="https://github.com/chowdhuryriham/aif-c01-practice-tests/blob/main/UPDATES.md">UPDATES.md</a>. Check it before exam day.</p>
-</section>
-
-<section class="card" id="official">
-  <h2>Official resources</h2>
-  <ul class="links">
-    <li><a href="https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html">AIF-C01 exam guide</a> (domains, in-scope services, revision history)</li>
-    <li><a href="https://aws.amazon.com/certification/certified-ai-practitioner/">Exam page</a> (format, cost, booking)</li>
-    <li><a href="https://docs.aws.amazon.com/bedrock/">Amazon Bedrock User Guide</a></li>
-    <li><a href="https://docs.aws.amazon.com/bedrock-agentcore/">Amazon Bedrock AgentCore Developer Guide</a></li>
-  </ul>
 </section>
 
 <footer>
@@ -197,13 +231,13 @@ const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){retu
 
 /* ---------- tabs ---------- */
 function show(which,scroll){
-  for(const t of ["tests","grader"]){$('#'+t).hidden=t!==which;$('#tab-'+t).setAttribute('aria-selected',t===which)}
-  if(history.replaceState)history.replaceState(null,'',which==='grader'?'#grader':location.pathname);
+  for(const t of ["tests","grader","resources"]){$('#'+t).hidden=t!==which;$('#tab-'+t).setAttribute('aria-selected',t===which)}
+  if(history.replaceState)history.replaceState(null,'',which==='tests'?location.pathname:'#'+which);
   if(scroll)$('.tabs').scrollIntoView({behavior:'smooth'});
 }
-$('#tab-tests').onclick=()=>show('tests');$('#tab-grader').onclick=()=>show('grader');
+$('#tab-tests').onclick=()=>show('tests');$('#tab-grader').onclick=()=>show('grader');$('#tab-resources').onclick=()=>show('resources');
 document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a){e.preventDefault();show(a.dataset.go,true)}});
-if(location.hash==='#grader')show('grader');
+if(location.hash==='#grader')show('grader');else if(location.hash==='#resources')show('resources');
 
 /* ---------- model tests ---------- */
 let T=null,qi=0,picks=[],t0=0;

@@ -35,6 +35,7 @@ Both tools use only the Python standard library.
 - Exam page (format, cost, booking): https://aws.amazon.com/certification/certified-ai-practitioner/
 - Amazon Bedrock User Guide: https://docs.aws.amazon.com/bedrock/
 - Amazon Bedrock AgentCore Developer Guide: https://docs.aws.amazon.com/bedrock-agentcore/
+- More free study links, grouped by exam domain: https://chowdhuryriham.github.io/aif-c01-practice-tests/#resources
 
 ## Found a mistake?
 
